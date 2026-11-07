@@ -1,4 +1,4 @@
-# CareerOS
+# CareerOS One
 
 Job-search tracker: opportunities, applications, a Kanban pipeline, calendar & reminders, analytics and document storage.
 **Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · shadcn/ui-style components (Radix) · Supabase (Postgres, Auth, Storage) · Recharts · React Hook Form + Zod · Lucide.**
