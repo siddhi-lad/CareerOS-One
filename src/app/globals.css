@@ -1,0 +1,201 @@
+@import "tailwindcss";
+@import "@fontsource-variable/bodoni-moda/opsz.css";
+@import "@fontsource-variable/bodoni-moda/opsz-italic.css";
+@import "@fontsource-variable/plus-jakarta-sans/wght.css";
+@import "@fontsource-variable/jetbrains-mono/wght.css";
+
+/*
+ * CareerOS design tokens — ported 1:1 from the Stitch "Executive Editorial"
+ * tailwind config + DESIGN.md. Palette, type scale, spacing and fonts are unchanged.
+ */
+@theme {
+  /* Surfaces & text (Stitch palette) */
+  --color-background: #faf9f7;
+  --color-surface: #faf9f7;
+  --color-surface-bright: #faf9f7;
+  --color-surface-dim: #dadad8;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f3f1;
+  --color-surface-container: #efeeec;
+  --color-surface-container-high: #e9e8e6;
+  --color-surface-container-highest: #e3e2e0;
+  --color-surface-variant: #e3e2e0;
+  --color-on-surface: #1a1c1b;
+  --color-on-surface-variant: #45474a;
+  --color-on-background: #1a1c1b;
+  --color-inverse-surface: #2f3130;
+  --color-inverse-on-surface: #f1f1ef;
+  --color-outline: #75777a;
+  --color-outline-variant: #c5c6ca;
+  --color-surface-tint: #5d5e61;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1a1c1e;
+  --color-on-primary-container: #838486;
+  --color-inverse-primary: #c6c6c9;
+  --color-secondary: #4e45d5;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #6860ef;
+  --color-on-secondary-container: #fffbff;
+  --color-secondary-fixed: #e3dfff;
+  --color-secondary-fixed-dim: #c3c0ff;
+  --color-on-secondary-fixed: #100069;
+  --color-on-secondary-fixed-variant: #372abf;
+  --color-tertiary: #000000;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #002115;
+  --color-on-tertiary-container: #339471;
+  --color-tertiary-fixed: #97f5cc;
+  --color-tertiary-fixed-dim: #7bd8b1;
+  --color-on-tertiary-fixed: #002115;
+  --color-on-tertiary-fixed-variant: #00513a;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #e2e2e5;
+  --color-primary-fixed-dim: #c6c6c9;
+  --color-on-primary-fixed: #1a1c1e;
+  --color-on-primary-fixed-variant: #454749;
+
+  /* DESIGN.md: hairline + status accents */
+  --color-hairline: #e8e6df;
+  --color-hairline-strong: #d3d0c6;
+  --color-status-indigo: #4338ca;
+  --color-status-indigo-bg: #eef2ff;
+  --color-status-indigo-line: #e0e7ff;
+  --color-status-emerald: #047857;
+  --color-status-emerald-bg: #ecfdf5;
+  --color-status-emerald-line: #d1fae5;
+  --color-status-amber: #b45309;
+  --color-status-amber-bg: #fffbeb;
+  --color-status-amber-line: #fef3c7;
+  --color-status-rose: #be123c;
+  --color-status-rose-bg: #fff1f2;
+  --color-status-rose-line: #ffe4e6;
+
+  /* Radii — Stitch values (lg=4px inputs/buttons, xl=8px cards) */
+  --radius-sm: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.75rem;
+
+  /* Spacing tokens */
+  --spacing-gutter: 1.25rem;
+  --spacing-gutter-mobile: 0.75rem;
+  --spacing-margin: 2rem;
+  --spacing-margin-mobile: 1rem;
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-space-xl: 2.5rem;
+
+  /* Fonts: Bodoni Moda (editorial) / Plus Jakarta Sans (UI) / JetBrains Mono (meta) */
+  --font-serif-display: "Bodoni Moda Variable", "Bodoni Moda", serif;
+  --font-sans-ui: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", sans-serif;
+  --font-mono-ui: "JetBrains Mono Variable", "JetBrains Mono", monospace;
+  --font-display-xl: var(--font-serif-display);
+  --font-display-xl-mobile: var(--font-serif-display);
+  --font-headline-lg: var(--font-serif-display);
+  --font-headline-lg-mobile: var(--font-serif-display);
+  --font-headline-md: var(--font-serif-display);
+  --font-headline-sm: var(--font-serif-display);
+  --font-title-md: var(--font-sans-ui);
+  --font-body-lg: var(--font-sans-ui);
+  --font-body-md: var(--font-sans-ui);
+  --font-body-sm: var(--font-sans-ui);
+  --font-label-md: var(--font-sans-ui);
+  --font-label-sm: var(--font-sans-ui);
+  --font-mono-meta: var(--font-mono-ui);
+
+  /* Type scale (size / line-height / tracking / weight) */
+  --text-display-xl: 48px;
+  --text-display-xl--line-height: 56px;
+  --text-display-xl--letter-spacing: -0.03em;
+  --text-display-xl--font-weight: 800;
+  --text-display-xl-mobile: 32px;
+  --text-display-xl-mobile--line-height: 38px;
+  --text-display-xl-mobile--letter-spacing: -0.02em;
+  --text-display-xl-mobile--font-weight: 800;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.025em;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.015em;
+  --text-headline-lg-mobile--font-weight: 700;
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: -0.015em;
+  --text-headline-md--font-weight: 600;
+  --text-headline-sm: 20px;
+  --text-headline-sm--line-height: 26px;
+  --text-headline-sm--letter-spacing: -0.01em;
+  --text-headline-sm--font-weight: 600;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: -0.01em;
+  --text-title-md--font-weight: 600;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 26px;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 22px;
+  --text-body-md--font-weight: 400;
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--font-weight: 400;
+  --text-label-md: 13px;
+  --text-label-md--line-height: 18px;
+  --text-label-md--letter-spacing: 0.01em;
+  --text-label-md--font-weight: 600;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.06em;
+  --text-label-sm--font-weight: 700;
+  --text-mono-meta: 11px;
+  --text-mono-meta--line-height: 16px;
+  --text-mono-meta--letter-spacing: 0.02em;
+  --text-mono-meta--font-weight: 500;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans-ui);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    overscroll-behavior: none;
+  }
+  /* One consistent, keyboard-visible focus treatment (DESIGN.md: 1.5px ring, no glow) */
+  :focus-visible {
+    outline: 1.5px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-secondary-fixed);
+  }
+  ::-webkit-scrollbar {
+    height: 8px;
+    width: 8px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-hairline-strong);
+    border-radius: 9999px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
