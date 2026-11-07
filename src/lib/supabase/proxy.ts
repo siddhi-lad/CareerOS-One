@@ -2,7 +2,15 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { isSupabaseConfigured, supabaseKey, supabaseUrl } from "./env";
 
-const PUBLIC_PATHS = ["/login", "/signup", "/forgot-password", "/auth", "/setup-required"];
+const PUBLIC_PATHS = [
+  "/",
+  "/login",
+  "/signup",
+  "/forgot-password",
+  "/auth",
+  "/setup-required",
+  "/contact",
+];
 const AUTH_PAGES = ["/login", "/signup", "/forgot-password"];
 
 const matches = (path: string, list: string[]) =>

@@ -2,10 +2,10 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export function Brand() {
+export function Brand({ href = "/dashboard" }: { href?: string }) {
   return (
     <Link
-      href="/dashboard"
+      href={href}
       className="flex items-center rounded-lg px-space-xs py-1"
     >
       <Image

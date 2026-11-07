@@ -1,5 +1,5 @@
 import {
-  CalendarDays, ChartColumn, Inbox, KanbanSquare, LayoutDashboard, ListChecks, Settings, type LucideIcon,
+  CalendarDays, ChartColumn, Inbox, KanbanSquare, LayoutDashboard, ListChecks, Settings, LifeBuoy, type LucideIcon,
 } from "lucide-react";
 
 export interface NavItem {
@@ -18,4 +18,5 @@ export const NAV_ITEMS: NavItem[] = [
   { href: "/calendar", label: "Calendar", icon: CalendarDays, badge: "calendar" },
   { href: "/analytics", label: "Analytics", icon: ChartColumn },
   { href: "/settings", label: "Settings", icon: Settings },
+  { href: "/contact", label: "Contact & Support", icon: LifeBuoy },
 ];
